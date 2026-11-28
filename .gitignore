@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+build/app.ico
+build/app.png
+*.spec
+build/wizard*.bmp
